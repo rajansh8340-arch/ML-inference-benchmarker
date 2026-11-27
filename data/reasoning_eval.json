@@ -1,0 +1,122 @@
+[
+  {
+    "id": "math_01",
+    "category": "arithmetic",
+    "prompt": "Compute 17 * 24 - 18. Reply with only the integer.",
+    "answer": "390"
+  },
+  {
+    "id": "math_02",
+    "category": "algebra",
+    "prompt": "Solve for x: 5x + 12 = 47. Reply with only the integer.",
+    "answer": "7"
+  },
+  {
+    "id": "math_03",
+    "category": "modular_arithmetic",
+    "prompt": "What is (123 + 456) mod 13? Reply with only the integer.",
+    "answer": "7"
+  },
+  {
+    "id": "math_04",
+    "category": "powers",
+    "prompt": "What is 2^10 - 24? Reply with only the integer.",
+    "answer": "1000"
+  },
+  {
+    "id": "math_05",
+    "category": "combinatorics",
+    "prompt": "How many subsets does a set with 5 elements have? Reply with only the integer.",
+    "answer": "32"
+  },
+  {
+    "id": "math_06",
+    "category": "sequences",
+    "prompt": "In the Fibonacci sequence 1, 1, 2, 3, 5, 8, ..., what is the 10th term? Reply with only the integer.",
+    "answer": "55"
+  },
+  {
+    "id": "math_07",
+    "category": "number_theory",
+    "prompt": "What is the sum of the first five prime numbers? Reply with only the integer.",
+    "answer": "28"
+  },
+  {
+    "id": "math_08",
+    "category": "geometry",
+    "prompt": "A right triangle has legs 9 and 12. What is its hypotenuse? Reply with only the integer.",
+    "answer": "15"
+  },
+  {
+    "id": "systems_09",
+    "category": "systems_math",
+    "prompt": "A tensor uses 800 MB in FP32. How many MB does 4-bit storage use (ignoring scale overhead)? Reply with only the integer.",
+    "answer": "100"
+  },
+  {
+    "id": "systems_10",
+    "category": "systems_math",
+    "prompt": "A model decodes 120 tokens in 2.5 seconds after TTFT. What is decode throughput in tok/s? Reply with only the integer.",
+    "answer": "48"
+  },
+  {
+    "id": "code_11",
+    "category": "python_slicing",
+    "prompt": "What does Python evaluate for \"quantization\"[1:6]? Reply with only the string.",
+    "answer": "uanti"
+  },
+  {
+    "id": "code_12",
+    "category": "python_comprehension",
+    "prompt": "What does Python return for sum([x * x for x in range(1, 5)])? Reply with only the integer.",
+    "answer": "30"
+  },
+  {
+    "id": "code_13",
+    "category": "python_loop",
+    "prompt": "In Python: x = 1; for i in range(1, 5): x *= i. What is x? Reply with only the integer.",
+    "answer": "24"
+  },
+  {
+    "id": "code_14",
+    "category": "python_bitwise",
+    "prompt": "What is (13 & 11) | 4 in Python? Reply with only the integer.",
+    "answer": "13"
+  },
+  {
+    "id": "code_15",
+    "category": "python_sets",
+    "prompt": "What is len(set([3, 1, 4, 1, 5, 9, 2, 6, 5])) in Python? Reply with only the integer.",
+    "answer": "7"
+  },
+  {
+    "id": "logic_16",
+    "category": "deductive_logic",
+    "prompt": "If A implies B, B implies C, and A is true, is C true or false? Reply with one word: true or false.",
+    "answer": "true"
+  },
+  {
+    "id": "logic_17",
+    "category": "boolean_logic",
+    "prompt": "Evaluate (True and False) or (not False and True). Reply with True or False.",
+    "answer": "True"
+  },
+  {
+    "id": "math_18",
+    "category": "probability",
+    "prompt": "Two fair 6-sided dice are rolled. How many outcomes sum to 7? Reply with only the integer.",
+    "answer": "6"
+  },
+  {
+    "id": "systems_19",
+    "category": "kv_cache_math",
+    "prompt": "A KV cache holds K and V tensors for 4 layers, seq_len=10, dim=8 in FP16 (2 bytes). Total bytes? Reply with only the integer.",
+    "answer": "1280"
+  },
+  {
+    "id": "code_20",
+    "category": "python_tracing",
+    "prompt": "What does Python print for: a, b = 3, 5; a, b = b, a + b; print(a + b)? Reply with only the integer.",
+    "answer": "13"
+  }
+]

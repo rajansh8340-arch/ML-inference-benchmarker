@@ -1,0 +1,49 @@
+experiment:
+  name: "fp16_baseline"
+  description: "FP16/FP32 baseline benchmark for LLM latency, memory footprint, perplexity, and numerical stability."
+  seed: 42
+  output_dir: "reports"
+
+model:
+  backend: "huggingface"
+  model_id: "Qwen/Qwen2.5-0.5B-Instruct"
+  precision: "fp16"
+  device: "auto"
+  quantization:
+    method: "none"
+    bits: 16
+    group_size: 128
+    symmetric: true
+  synthetic:
+    vocab_size: 128
+    hidden_size: 1536
+    num_layers: 2
+    num_heads: 8
+    intermediate_size: 4096
+    max_seq_len: 256
+    calibration_steps: 2
+    calibration_lr: 0.00022
+
+profiling:
+  batch_sizes: [1, 4, 8]
+  prompt_tokens: 32
+  max_new_tokens: 16
+  warmup_runs: 1
+  timed_runs: 2
+  num_threads: 4
+
+evaluation:
+  dataset_path: "data/reasoning_eval.json"
+  max_items: 20
+  max_gen_tokens: 24
+
+numerical_debug:
+  enabled: true
+  grad_explosion_threshold: 100.0
+  grad_vanishing_threshold: 1.0e-7
+  compare_against_fp32: true
+  run_backward_check: true
+
+ollama:
+  base_url: "http://localhost:11434"
+  timeout_sec: 60
